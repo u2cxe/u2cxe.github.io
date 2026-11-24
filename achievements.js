@@ -1,11 +1,11 @@
 /* Update these values when your TryHackMe profile changes. */
-const THM_PROFILE = { topPercent: 3, badges: 29, rooms: 150, roomsSuffix: '+', updated: 'November 21, 2026', url: 'https://tryhackme.com/p/u2cxe' };
+const THM_PROFILE = { topPercent: 2, badges: 30, badgesSuffix: '+', rooms: 150, roomsSuffix: '+', updated: 'November 24, 2026', url: 'https://tryhackme.com/p/u2cxe' };
 (() => {
   const q=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
   const section=q('#achievements');
   const metrics=[
     {key:'rank',label:'Global standing',value:THM_PROFILE.topPercent,prefix:'Top ',suffix:'%',title:'Building momentum.',text:'Among the top '+THM_PROFILE.topPercent+'% of TryHackMe users. A milestone in a learning journey that keeps moving.',caption:'GLOBAL RANKING',kind:'rank'},
-    {key:'badges',label:'Badges earned',value:THM_PROFILE.badges,prefix:'',suffix:'',title:'Milestones collected.',text:THM_PROFILE.badges+' badges earned on TryHackMe. Each marker below represents one earned badge; see the profile for the official badge collection.',caption:'BADGE COUNT / '+THM_PROFILE.badges+' EARNED',kind:'badges'},
+    {key:'badges',label:'Badges earned',value:THM_PROFILE.badges,prefix:'',suffix:THM_PROFILE.badgesSuffix,title:'Milestones collected.',text:THM_PROFILE.badges+THM_PROFILE.badgesSuffix+' badges earned on TryHackMe. The markers illustrate the first 30 milestones; see my profile for the full collection.',caption:'BADGE COUNT / '+THM_PROFILE.badges+THM_PROFILE.badgesSuffix+' EARNED',kind:'badges'},
     {key:'rooms',label:'Rooms completed',value:THM_PROFILE.rooms,prefix:'',suffix:THM_PROFILE.roomsSuffix,title:'Learning through practice.',text:THM_PROFILE.rooms+THM_PROFILE.roomsSuffix+' rooms completed. Hands-on practice is the foundation of my cybersecurity learning.',caption:'COMPLETED ROOMS / '+THM_PROFILE.rooms+THM_PROFILE.roomsSuffix,kind:'rooms'}
   ];
   q('#thm-date').textContent='PROFILE SNAPSHOT · '+THM_PROFILE.updated.toUpperCase();
@@ -35,9 +35,9 @@ const THM_PROFILE = { topPercent: 3, badges: 29, rooms: 150, roomsSuffix: '+', u
   select(0);
   let counted=false;
   const obs=new IntersectionObserver(es=>{if(!es[0].isIntersecting||counted)return;counted=true;obs.disconnect();const start=performance.now();function frame(t){const p=calm?1:Math.min((t-start)/1400,1),eased=1-Math.pow(1-p,3);metrics.forEach((m,i)=>countNodes[i].textContent=m.prefix+Math.round(m.value*eased)+m.suffix);if(p<1)requestAnimationFrame(frame);}requestAnimationFrame(frame);},{threshold:.2});obs.observe(q('#achievement-tabs'));
-  const chips=document.createElement('a');chips.href='#achievements';chips.className='hero-achievement';chips.innerHTML='<span class="achievement-pulse"></span><b>TRYHACKME</b> TOP '+THM_PROFILE.topPercent+'% <i>/</i> '+THM_PROFILE.badges+' BADGES <i>/</i> '+THM_PROFILE.rooms+THM_PROFILE.roomsSuffix+' ROOMS <span>↗</span>';q('.hero .lead').after(chips);
+  const chips=document.createElement('a');chips.href='#achievements';chips.className='hero-achievement';chips.innerHTML='<span class="achievement-pulse"></span><b>TRYHACKME</b> TOP '+THM_PROFILE.topPercent+'% <i>/</i> '+THM_PROFILE.badges+THM_PROFILE.badgesSuffix+' BADGES <i>/</i> '+THM_PROFILE.rooms+THM_PROFILE.roomsSuffix+' ROOMS <span>↗</span>';q('.hero .lead').after(chips);
   sections.splice(2,0,['achievements','TryHackMe ranking, badges and rooms']);
-  C.stats=()=>`TryHackMe @u2cxe\nTop ${THM_PROFILE.topPercent}% globally\n${THM_PROFILE.badges} badges earned\n${THM_PROFILE.rooms}${THM_PROFILE.roomsSuffix} rooms completed\nUpdated: ${THM_PROFILE.updated}\n${THM_PROFILE.url}`;
+  C.stats=()=>`TryHackMe @u2cxe\nTop ${THM_PROFILE.topPercent}% globally\n${THM_PROFILE.badges}${THM_PROFILE.badgesSuffix} badges earned\n${THM_PROFILE.rooms}${THM_PROFILE.roomsSuffix} rooms completed\nUpdated: ${THM_PROFILE.updated}\n${THM_PROFILE.url}`;
   const oldHelp=C.help;C.help=()=>oldHelp()+'  stats';
   const quick=document.createElement('button');quick.type='button';quick.className='control';quick.textContent='stats';quick.onclick=()=>{ci.value='stats';ci.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',bubbles:true}));ci.focus();};q('.console-shortcuts').append(quick);
   const navLink=document.createElement('a');navLink.href='#achievements';navLink.textContent='awards';q('nav a[href="#weapon"]').after(navLink);
