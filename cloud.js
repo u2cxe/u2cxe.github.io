@@ -1,0 +1,1 @@
+(() => {const dialog=document.getElementById('cloud-dialog');document.getElementById('view-cloud').onclick=()=>dialog.showModal();document.getElementById('close-cloud').onclick=()=>dialog.close();})();
