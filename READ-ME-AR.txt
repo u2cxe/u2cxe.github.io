@@ -193,3 +193,5 @@ V13: certificate issuer filters, profile copy button, roadmap and cd terminal co
 
 V16: Removed subnet calculator and all quizzes. Added animated focus tabs and compact quick-navigation dock. Top 1%, 34 badges, 170+ rooms retained. Customize experience.js and experience.css.
 V17: Removed Packet Explorer, its navigation links and packets command.
+
+V18: Added CyberWarFare Labs Certified Cyber Security Analyst (C3SA), November 29, 2026. Credential ID 6b0be76ddfe42933ae754357. Includes certificate preview, original PDF and issuer verification link. Total: 5 credentials.

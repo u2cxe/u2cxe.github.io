@@ -1,1 +1,1 @@
-(() => {const dialog=document.getElementById('cloud-dialog');document.getElementById('view-cloud').onclick=()=>dialog.showModal();document.getElementById('close-cloud').onclick=()=>dialog.close();})();
+(() => {['cloud','analyst'].forEach(name=>{const dialog=document.getElementById(name+'-dialog');document.getElementById('view-'+name).onclick=()=>dialog.showModal();document.getElementById('close-'+name).onclick=()=>dialog.close();});})();
