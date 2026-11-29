@@ -1,11 +1,11 @@
 /* Update these values when your TryHackMe profile changes. */
-const THM_PROFILE = { topPercent: 2, badges: 30, badgesSuffix: '+', rooms: 150, roomsSuffix: '+', updated: 'November 24, 2026', url: 'https://tryhackme.com/p/u2cxe' };
+const THM_PROFILE = { topPercent: 1, badges: 34, badgesSuffix: '', rooms: 170, roomsSuffix: '+', updated: 'November 29, 2026', url: 'https://tryhackme.com/p/u2cxe' };
 (() => {
   const q=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
   const section=q('#achievements');
   const metrics=[
     {key:'rank',label:'Global standing',value:THM_PROFILE.topPercent,prefix:'Top ',suffix:'%',title:'Building momentum.',text:'Among the top '+THM_PROFILE.topPercent+'% of TryHackMe users. A milestone in a learning journey that keeps moving.',caption:'GLOBAL RANKING',kind:'rank'},
-    {key:'badges',label:'Badges earned',value:THM_PROFILE.badges,prefix:'',suffix:THM_PROFILE.badgesSuffix,title:'Milestones collected.',text:THM_PROFILE.badges+THM_PROFILE.badgesSuffix+' badges earned on TryHackMe. The markers illustrate the first 30 milestones; see my profile for the full collection.',caption:'BADGE COUNT / '+THM_PROFILE.badges+THM_PROFILE.badgesSuffix+' EARNED',kind:'badges'},
+    {key:'badges',label:'Badges earned',value:THM_PROFILE.badges,prefix:'',suffix:THM_PROFILE.badgesSuffix,title:'Milestones collected.',text:THM_PROFILE.badges+THM_PROFILE.badgesSuffix+' badges earned on TryHackMe. Each marker represents an earned badge; see my profile for the full collection.',caption:'BADGE COUNT / '+THM_PROFILE.badges+THM_PROFILE.badgesSuffix+' EARNED',kind:'badges'},
     {key:'rooms',label:'Rooms completed',value:THM_PROFILE.rooms,prefix:'',suffix:THM_PROFILE.roomsSuffix,title:'Learning through practice.',text:THM_PROFILE.rooms+THM_PROFILE.roomsSuffix+' rooms completed. Hands-on practice is the foundation of my cybersecurity learning.',caption:'COMPLETED ROOMS / '+THM_PROFILE.rooms+THM_PROFILE.roomsSuffix,kind:'rooms'}
   ];
   q('#thm-date').textContent='PROFILE SNAPSHOT · '+THM_PROFILE.updated.toUpperCase();

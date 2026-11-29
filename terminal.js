@@ -3,7 +3,7 @@
  const input=document.querySelector('#hero-command'),output=document.querySelector('#hero-output'),form=document.querySelector('#hero-cli-form');
  const history=[];let position=0;
  const commands={
-  help:()=> 'whoami                 Meet Abdulrahman\npwd                    Current profile directory\nls                     List profile files\ncat focus.txt          Red team focus\ncat about.txt          Education and background\nskills                 Explore my toolkit\ncerts                  Certificates and learning paths\nstats                  TryHackMe progress\nawards                 Academic recognition\ncontact                Social profiles and website\nlab                    Open the network simulation\npackets                Open the packet explorer\nroadmap                Show my learning roadmap\ncd certs               Jump to certificates (also awards, skills, roadmap, home)\ntheme                  Switch red / ice theme\nclear                  Clear this terminal',
+  help:()=> 'whoami                 Meet Abdulrahman\npwd                    Current profile directory\nls                     List profile files\ncat focus.txt          Red team focus\ncat about.txt          Education and background\nskills                 Explore my toolkit\ncerts                  Certificates and learning paths\nstats                  TryHackMe progress\nawards                 Academic recognition\ncontact                Social profiles and website\nlab                    Open the network simulation\nroadmap                Show my learning roadmap\ncd certs               Jump to certificates (also awards, skills, roadmap, home)\ntheme                  Switch red / ice theme\nclear                  Clear this terminal',
   whoami:()=> 'Abdulrahman Ghanayem\n@u2cxe · Networks & Cybersecurity\nRed Team · Penetration Tester · Network Pentester',
   pwd:()=> '/home/u2cxe',
   ls:()=> 'about.txt    focus.txt    skills/\ncertificates/    achievements/    labs/    contact.txt',
@@ -15,7 +15,6 @@
   skills:()=>Object.entries(T).map(([name,details])=>name+' — '+details[0]+(['Nmap','Wireshark'].includes(name)?' [completed · proficient]':' [learning]')).join('\n'),
   certs:()=>C.certs(),stats:()=>C.stats(),awards:()=>C.awards(),contact:()=>commands.cat('contact.txt'),
   lab:()=>{document.querySelector('#network-lab').scrollIntoView({behavior:calm?'instant':'smooth'});return 'Opening the local network simulation…';},
-  packets:()=>{document.querySelector('#packet-lab').scrollIntoView({behavior:calm?'instant':'smooth'});return 'Opening the packet explorer…';},
   roadmap:()=>C.roadmap(),
   cd:args=>{const routes={certs:'creds',awards:'achievements',skills:'weapon',roadmap:'path',home:'top'};if(!Object.hasOwn(routes,args))return 'Usage: cd certs | awards | skills | roadmap | home';document.getElementById(routes[args]).scrollIntoView({behavior:calm?'instant':'smooth'});return 'Opening '+args+'…';},
   theme:()=>C.theme(),clear:()=>{output.replaceChildren();return '';}
