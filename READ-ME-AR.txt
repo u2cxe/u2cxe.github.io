@@ -1,3 +1,8 @@
+V19 / December 2, 2026
+TryHackMe: Top 1%, global rank #25,296, 37 badges, 170+ rooms.
+New: global ranking radar, searchable Quick access (Ctrl/Cmd+K), rank terminal command, animated focus paths, heading signals and certificate entry transitions.
+Edit THM_PROFILE in achievements.js to update all stats. New visuals: showcase.css / showcase.js.
+
 u2cxe — Interactive V3
 
 طريقة الرفع:
@@ -25,7 +30,7 @@ upgrade.js و upgrade.css: تحسينات النسخة السابقة.
 
 
 تحديث V4 — إنجازات TryHackMe:
-Top 1% / 34 Badges / 170+ Rooms.
+Top 1% / 37 Badges / 170+ Rooms.
 الأرقام حسب تحديثك بتاريخ 15 نوفمبر 2026، وليست مرتبطة بواجهة تحديث مباشر.
 لتغييرها لاحقاً عدّل THM_PROFILE في أول ملف achievements.js.
 أضيفت لوحة تفاعلية، عدادات متحركة، حلقة مضيئة وشبكة الغرف وحركات الأزرار والعناوين والشهادات.
@@ -44,7 +49,7 @@ V6 — Cyber Security 101
 أضيفت شهادة إكمال مسار Cyber Security 101 بتاريخ 24 نوفمبر 2026، المدة 45 ساعة و23 دقيقة.
 رقم الشهادة: THM-UOSTUCM3TN
 رابط التحقق: https://tryhackme.com/certificate/THM-UOSTUCM3TN
-إحصائيات TryHackMe: Top 1% و34 Badge و170+ غرفة، بتاريخ 24 نوفمبر 2026.
+إحصائيات TryHackMe: Top 1% و37 Badge و170+ غرفة، بتاريخ 24 نوفمبر 2026.
 ارفع محتويات هذه النسخة كاملة، خصوصاً index.html و achievements.js و interactive.js ومجلد certificates.
 
 
@@ -64,7 +69,7 @@ cat about.txt: education, university and academic excellence.
 cat contact.txt / contact: website, GitHub, TryHackMe and LinkedIn URLs.
 skills: toolkit with learning/proficiency status.
 certs: earned certificates and learning paths.
-stats: Top 1%, 34 badges, 170+ rooms on TryHackMe.
+stats: Top 1%, 37 badges, 170+ rooms on TryHackMe.
 awards: academic excellence award.
 lab: scroll to network simulation.
 theme: switch red / ice appearance.
@@ -93,7 +98,7 @@ cat about.txt: education, university and academic excellence.
 cat contact.txt / contact: website, GitHub, TryHackMe and LinkedIn URLs.
 skills: toolkit with learning/proficiency status.
 certs: earned certificates and learning paths.
-stats: Top 1%, 34 badges, 170+ rooms on TryHackMe.
+stats: Top 1%, 37 badges, 170+ rooms on TryHackMe.
 awards: academic excellence award.
 lab: scroll to network simulation.
 theme: switch red / ice appearance.
@@ -124,7 +129,7 @@ cat about.txt: education, university and academic excellence.
 cat contact.txt / contact: website, GitHub, TryHackMe and LinkedIn URLs.
 skills: toolkit with learning/proficiency status.
 certs: earned certificates and learning paths.
-stats: Top 1%, 34 badges, 170+ rooms on TryHackMe.
+stats: Top 1%, 37 badges, 170+ rooms on TryHackMe.
 awards: academic excellence award.
 lab: scroll to network simulation.
 theme: switch red / ice appearance.
@@ -150,7 +155,7 @@ cat about.txt: education, university and academic excellence.
 cat contact.txt / contact: website, GitHub, TryHackMe and LinkedIn URLs.
 skills: toolkit with learning/proficiency status.
 certs: earned certificates and learning paths.
-stats: Top 1%, 34 badges, 170+ rooms on TryHackMe.
+stats: Top 1%, 37 badges, 170+ rooms on TryHackMe.
 awards: academic excellence award.
 lab: scroll to network simulation.
 theme: switch red / ice appearance.
@@ -176,7 +181,7 @@ cat about.txt: education, university and academic excellence.
 cat contact.txt / contact: website, GitHub, TryHackMe and LinkedIn URLs.
 skills: toolkit with learning/proficiency status.
 certs: earned certificates and learning paths.
-stats: Top 1%, 34 badges, 170+ rooms on TryHackMe.
+stats: Top 1%, 37 badges, 170+ rooms on TryHackMe.
 awards: academic excellence award.
 lab: scroll to network simulation.
 theme: switch red / ice appearance.
@@ -189,9 +194,9 @@ Edit terminal.css to change the terminal layout and appearance.
 Upload all ZIP contents to the root of your GitHub Pages repository.
 Keep CNAME, .nojekyll, assets and certificates together with index.html.
 
-V13: certificate issuer filters, profile copy button, roadmap and cd terminal commands. THM: Top 1%, 34 badges, 170+ rooms.
+V13: certificate issuer filters, profile copy button, roadmap and cd terminal commands. THM: Top 1%, 37 badges, 170+ rooms.
 
-V16: Removed subnet calculator and all quizzes. Added animated focus tabs and compact quick-navigation dock. Top 1%, 34 badges, 170+ rooms retained. Customize experience.js and experience.css.
+V16: Removed subnet calculator and all quizzes. Added animated focus tabs and compact quick-navigation dock. Top 1%, 37 badges, 170+ rooms retained. Customize experience.js and experience.css.
 V17: Removed Packet Explorer, its navigation links and packets command.
 
 V18: Added CyberWarFare Labs Certified Cyber Security Analyst (C3SA), November 29, 2026. Credential ID 6b0be76ddfe42933ae754357. Includes certificate preview, original PDF and issuer verification link. Total: 5 credentials.
