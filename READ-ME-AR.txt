@@ -1,3 +1,9 @@
+V21 / December 3, 2026
+Completed roadmap items now appear individually: CCNA, Pre Security, Cyber Security 101, Junior Penetration Tester learning path, CWL CSF, and CWL C3SA. Future stages unchanged.
+
+V20 / December 3, 2026
+Roadmap updated from Full_Scope_Pentester_Roadmap_AR.pdf: concise stages only. Completed foundations retained; eJPT remains in progress. Later stages are goals, not earned credentials. Roadmap console output updated too.
+
 V19 / December 2, 2026
 TryHackMe: Top 1%, global rank #25,296, 37 badges, 170+ rooms.
 New: global ranking radar, searchable Quick access (Ctrl/Cmd+K), rank terminal command, animated focus paths, heading signals and certificate entry transitions.
